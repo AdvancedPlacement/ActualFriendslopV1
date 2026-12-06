@@ -64,7 +64,7 @@ layout_mode = 2
 [node name="LabelTitle" type="Label" parent="Control/Center/MarginContainer/HBoxContainer/TubeMenu" unique_id=455454260]
 layout_mode = 2
 theme_override_font_sizes/font_size = 24
-text = "Androo Game"
+text = "Friendslop V1"
 
 [node name="LabelUsername" type="Label" parent="Control/Center/MarginContainer/HBoxContainer/TubeMenu" unique_id=1449943180]
 layout_mode = 2
@@ -95,7 +95,7 @@ text = "Join"
 [node name="ButtonQuitTube" type="Button" parent="Control/Center/MarginContainer/HBoxContainer/TubeMenu" unique_id=614329493]
 unique_name_in_owner = true
 layout_mode = 2
-text = "Quit"
+text = "Disconnect"
 
 [node name="HSeparator2" type="HSeparator" parent="Control/Center/MarginContainer/HBoxContainer/TubeMenu" unique_id=1704946178]
 layout_mode = 2
